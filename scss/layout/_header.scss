@@ -1,0 +1,53 @@
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 24px;
+}
+
+.topbar .brand {
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.2em;
+  color: #3b2b9b;
+}
+
+.topbar .topnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.topbar .nav-link {
+  border: none;
+  background: #f0efff;
+  color: #4b3fc7;
+  padding: 10px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.topbar .nav-link.active,
+.topbar .nav-link:hover {
+  background: #5b4ffe;
+  color: #ffffff;
+}
+
+.topbar .top-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.topbar .icon-button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #3b2b9b;
+  cursor: pointer;
+}
